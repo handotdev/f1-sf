@@ -1,0 +1,31 @@
+MIT License
+
+Copyright (c) 2026 handotdev and APEX contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+# APEX · San Francisco 2086 asset license
+
+The APEX contributors offer their original artwork, vehicle models, scenes, animation, rendered images, music, sound design and film under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). This includes the original content in `public/assets/`, `public/mark.svg`, the Blender vehicle and scene files, and the release media, to the extent the contributors hold the relevant rights.
+
+For attribution, credit **APEX · San Francisco 2086 by handotdev and contributors**, link to [the project](https://github.com/handotdev/apex-sf-2086) and [the license](https://creativecommons.org/licenses/by/4.0/), and indicate any changes.
+
+The distant Pacific and Marin panoramas were created with OpenAI ImageGen. The project records the prompts in `blender/sky-art-direction.txt`.
+
+The source code and documentation are covered by the [MIT license](LICENSE). Third-party code and fonts, including fonts packed into Blender files, retain their own licenses in [the third-party notices](public/THIRD-PARTY.txt). No trademark rights or endorsements are granted. This is an independent fictional racing project.

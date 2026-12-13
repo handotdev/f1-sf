@@ -1,0 +1,33 @@
+# Local tooling, secrets and deployment state
+.work/
+.env
+.env.*
+!.env.example
+.vercel/
+node_modules/
+dist/
+*.log
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+*.pem
+*.key
+.npmrc
+
+# Downloads, renders and native projects are versioned in GitHub Releases.
+/APEX.html
+/*.zip
+/*.mp4
+/*.mov
+/SHA256SUMS.txt
+/blender/*.blend
+/blender/*.blend[0-9]*
+/blender/unpacked/
+/blender/output/
+/blender/renders/
+/blender/teaser/
+/blender/*.png
+/review/*
+!/review/APEX.png
+!/review/master-sheet.png

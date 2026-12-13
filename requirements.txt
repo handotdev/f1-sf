@@ -1,0 +1,7 @@
+# Tested with CPython 3.13 on macOS arm64. The website runs without Python.
+bpy==5.3.1
+numpy==2.5.5
+scipy==1.18.1
+fonttools==4.69.1
+brotli==1.2.1
+imageio-ffmpeg==0.8.2
