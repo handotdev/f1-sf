@@ -23,6 +23,16 @@ The car accelerates and follows the curves automatically. Steer into a rival’s
 
 Touch and standard gamepads are also supported. For the 30-second film, select **Watch trailer** on the opening screen. The [guide](GUIDE.md#drive) covers replay speed, camera controls and the sound mixes.
 
+## Downloads
+
+| Download | Use it for |
+| --- | --- |
+| [APEX.html](https://github.com/handotdev/apex-sf-2086/releases/latest/download/APEX.html) · 48 MB | Play the race and watch the film offline in a desktop browser. |
+| [APEX-Website.zip](https://github.com/handotdev/apex-sf-2086/releases/latest/download/APEX-Website.zip) · 35 MB | Serve the production build from any static host. |
+| [APEX-Studio.zip](https://github.com/handotdev/apex-sf-2086/releases/latest/download/APEX-Studio.zip) · 271 MB | Edit the car, city, light study and timeline in Blender. Includes the 3840 × 1608 film and packed audio. |
+
+[Verify your downloads](https://github.com/handotdev/apex-sf-2086/releases/latest/download/SHA256SUMS.txt) with the SHA-256 checksums from the [latest release](https://github.com/handotdev/apex-sf-2086/releases/latest).
+
 ## Run locally
 
 Use Node.js 22.18 or a compatible newer release with npm. The checkout includes all runtime assets. The web build needs no Blender installation, accounts, secrets or backend.
@@ -56,7 +66,7 @@ For Vercel, import the repository root. [vercel.json](vercel.json) runs the test
 | Blender | [Car](blender/vehicle.py), [circuit](blender/circuit.py), [lighting](blender/teaser.py), [edit](blender/timeline.py) |
 | Film | [Camera choreography](src/film.js), [frame capture](tools/capture.mjs), [15-shot contact sheet](review/master-sheet.png) |
 
-To edit the native projects, download the **Studio** archive from [Releases](https://github.com/handotdev/apex-sf-2086/releases/latest). Keep the four Blender files together and the film one folder above them. The [production guide](GUIDE.md#edit-in-blender) explains the native scene tracks, packed audio stems, and how to bring a Blender edit into the race.
+Extract the entire **Studio** archive before opening `blender/APEX Edit.blend`. Keep the four Blender files together and the film one folder above them. The [production guide](GUIDE.md#edit-in-blender) explains the native scene tracks, packed audio stems, and how to bring a Blender edit into the race.
 
 ## Contributing
 
